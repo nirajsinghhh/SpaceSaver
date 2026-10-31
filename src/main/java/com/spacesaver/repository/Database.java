@@ -28,6 +28,7 @@ public final class Database {
         config.enforceForeignKeys(true);
         config.setBusyTimeout(5000);
         config.setJournalMode(SQLiteConfig.JournalMode.WAL);
+        config.setSynchronous(SQLiteConfig.SynchronousMode.NORMAL);
         return DriverManager.getConnection(url, config.toProperties());
     }
 

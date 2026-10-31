@@ -4,11 +4,11 @@ import com.spacesaver.config.AppContext;
 import com.spacesaver.ui.view.DashboardView;
 import com.spacesaver.ui.view.PlaceholderView;
 import com.spacesaver.ui.view.Refreshable;
+import com.spacesaver.ui.view.ScannerView;
 import com.spacesaver.ui.view.SettingsView;
 import javafx.geometry.Insets;
 import javafx.scene.Node;
 import javafx.scene.control.Label;
-import javafx.scene.control.Toggle;
 import javafx.scene.control.ToggleButton;
 import javafx.scene.control.ToggleGroup;
 import javafx.scene.layout.BorderPane;
@@ -46,7 +46,6 @@ public final class MainView extends BorderPane {
         sidebar.getStyleClass().add("sidebar");
 
         ToggleGroup group = new ToggleGroup();
-        // Keep one item always selected: re-select if the user clicks the active item.
         group.selectedToggleProperty().addListener((obs, previous, current) -> {
             if (current == null && previous != null) {
                 group.selectToggle(previous);
@@ -85,6 +84,7 @@ public final class MainView extends BorderPane {
     private Node createView(Screen screen) {
         return switch (screen) {
             case DASHBOARD -> new DashboardView(context);
+            case SCANNER -> new ScannerView(context);
             case SETTINGS -> new SettingsView(context);
             default -> new PlaceholderView(screen);
         };

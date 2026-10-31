@@ -87,3 +87,55 @@
 .progress-critical {
     -fx-accent: #d9534f;
 }
+
+.primary-button {
+    -fx-background-color: #3e7bfa;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6;
+    -fx-padding: 8 18 8 18;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #2f66d8;
+}
+
+.primary-button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.secondary-button {
+    -fx-background-color: #e4e7eb;
+    -fx-text-fill: #1f2933;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16 8 16;
+    -fx-cursor: hand;
+}
+
+.secondary-button:hover {
+    -fx-background-color: #d3d8de;
+}
+
+.secondary-button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.stat-value {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f2933;
+}
+
+.stat-label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #616e7c;
+}
+
+.status-text {
+    -fx-text-fill: #323f4b;
+}
+
+.status-error {
+    -fx-text-fill: #b3261e;
+}
